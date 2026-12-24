@@ -25,6 +25,6 @@ xattr -dr com.apple.quarantine /Applications/Bydyk.app
 ## How this tap is updated
 
 Each release of Bydyk-App/bydyk updates `Casks/bydyk.rb` (version and
-checksum) from its release workflow, using a deploy key with write access to
+checksum) from its release workflow, through an org GitHub App installed on
 this repository only. Changes to anything else in the cask are made here by
 hand.
