@@ -1,6 +1,6 @@
 # Bydyk Homebrew tap
 
-[Homebrew](https://brew.sh) cask for [Bydyk](https://github.com/Bydyk-App/bydyk.app),
+[Homebrew](https://brew.sh) cask for [Bydyk](https://github.com/Bydyk-App/bydyk-app),
 a local-first task manager and calendar. Apple silicon Macs only.
 
 ```sh
@@ -26,7 +26,7 @@ xattr -dr com.apple.quarantine /Applications/Bydyk.app
 
 ## How this tap is updated
 
-Each release of Bydyk-App/bydyk.app updates `Casks/bydyk.rb` (version and
+Each release of Bydyk-App/bydyk-app updates `Casks/bydyk.rb` (version and
 checksum) from its release workflow, through an org GitHub App installed on
 this repository only. Changes to anything else in the cask are made here by
 hand.
