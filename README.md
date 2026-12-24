@@ -7,7 +7,9 @@ a local-first task manager and calendar. Apple silicon Macs only.
 brew install --cask bydyk-app/tap/bydyk
 ```
 
-Update with `brew upgrade --cask bydyk`. Remove with
+Bydyk updates itself (Settings › General › Updates), so `brew upgrade` leaves
+it alone; `brew upgrade --greedy --cask bydyk` updates it through Homebrew
+instead. Remove with
 `brew uninstall --cask bydyk`, or `brew uninstall --zap --cask bydyk` to also
 delete your Bydyk data (the encryption key stays in the login keychain under
 "app.bydyk"; delete it in Keychain Access if you want it gone too).
