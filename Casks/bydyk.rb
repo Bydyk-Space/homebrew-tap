@@ -1,12 +1,12 @@
 cask "bydyk" do
-  # The release workflow of Bydyk-App/bydyk-app rewrites these two lines.
+  # The release workflow of Bydyk-Space/bydyk-app rewrites these two lines.
   version "0.1.0"
   sha256 "0000000000000000000000000000000000000000000000000000000000000000"
 
-  url "https://github.com/Bydyk-App/bydyk-app/releases/download/v#{version}/Bydyk_#{version}_aarch64.dmg"
+  url "https://github.com/Bydyk-Space/bydyk-app/releases/download/v#{version}/Bydyk_#{version}_aarch64.dmg"
   name "Bydyk"
   desc "Local-first task manager and calendar"
-  homepage "https://github.com/Bydyk-App/bydyk-app"
+  homepage "https://github.com/Bydyk-Space/bydyk-app"
 
   livecheck do
     url :url
