@@ -1,7 +1,7 @@
 cask "bydyk" do
   # The release workflow of Bydyk-Space/bydyk-app rewrites these two lines.
-  version "0.1.5"
-  sha256 "d75484d67a0e1fa930a47b60823b0b2100947ab44802798217c8304164404b58"
+  version "0.1.6"
+  sha256 "56d457a1596874ec00af4ea57190855a05d1b5730530b06669dddceafa5641a7"
 
   url "https://github.com/Bydyk-Space/bydyk-app/releases/download/v#{version}/Bydyk_#{version}_aarch64.dmg"
   name "Bydyk"
